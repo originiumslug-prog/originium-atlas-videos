@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-11-30T23:40:20+00:00",
+  "lastCheckedAt": "2026-12-01T12:11:01+00:00",
   "videos": [
     {
       "id": "L6jDEkeIZXE",
@@ -23,11 +23,6 @@
       "id": "QtBSumtUYbw",
       "title": "アークナイツ「泡影を穿つ碧雷」イベントPV",
       "publishedAt": "2026-11-14T09:00:35+00:00"
-    },
-    {
-      "id": "CHRh08VZQPA",
-      "title": "アークナイツ「モンスターハンターコラボ」泡影を穿つ碧雷TVCM",
-      "publishedAt": "2026-11-12T08:55:58+00:00"
     },
     {
       "id": "mJ0u-iqsT0s",
@@ -78,6 +73,11 @@
       "id": "p-9Pb4NlNrE",
       "title": "「All by My Design」Nina Storey",
       "publishedAt": "2026-10-22T07:58:07+00:00"
+    },
+    {
+      "id": "LFteOHSZPfE",
+      "title": "アークナイツスペシャルPV「人生」",
+      "publishedAt": "2026-10-21T08:00:29+00:00"
     }
   ]
 }
