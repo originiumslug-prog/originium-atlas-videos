@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-03T13:49:29+00:00",
+  "lastCheckedAt": "2026-12-04T08:40:39+00:00",
   "videos": [
+    {
+      "id": "6BrI56JVPe0",
+      "title": "「When Summer's Gone」Peach Illusion",
+      "publishedAt": "2026-12-04T07:57:38+00:00"
+    },
     {
       "id": "L6jDEkeIZXE",
       "title": "アークナイツ「モンスターハンターコラボ」復刻紅炎遣らう落葉TVCM",
@@ -73,11 +78,6 @@
       "id": "p-9Pb4NlNrE",
       "title": "「All by My Design」Nina Storey",
       "publishedAt": "2026-10-22T07:58:07+00:00"
-    },
-    {
-      "id": "LFteOHSZPfE",
-      "title": "アークナイツスペシャルPV「人生」",
-      "publishedAt": "2026-10-21T08:00:29+00:00"
     }
   ]
 }
