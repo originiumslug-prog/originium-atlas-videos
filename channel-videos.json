@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-09T02:54:04+00:00",
+  "lastCheckedAt": "2026-12-09T17:18:46+00:00",
   "videos": [
+    {
+      "id": "yYOeumGeAR0",
+      "title": "アークナイツ「危機契約#5」イベントPV",
+      "publishedAt": "2026-12-09T09:00:20+00:00"
+    },
     {
       "id": "6BrI56JVPe0",
       "title": "「When Summer's Gone」Peach Illusion",
@@ -73,11 +78,6 @@
       "id": "TrI5jgIhO4Q",
       "title": "一分（ちょい）でわかるテラ 第8話 テラに源石がなくなったとしたら？",
       "publishedAt": "2026-10-24T08:00:06+00:00"
-    },
-    {
-      "id": "p-9Pb4NlNrE",
-      "title": "「All by My Design」Nina Storey",
-      "publishedAt": "2026-10-22T07:58:07+00:00"
     }
   ]
 }
