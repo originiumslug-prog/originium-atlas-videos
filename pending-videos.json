@@ -1,6 +1,6 @@
 {
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
-  "lastCheckedAt": "2026-12-14T08:01:54Z",
+  "lastCheckedAt": "2026-12-15T05:20:43Z",
   "videos": [
     {
       "id": "TrI5jgIhO4Q",
@@ -202,6 +202,13 @@
       "id": "yYOeumGeAR0",
       "title": "アークナイツ「危機契約#5」イベントPV",
       "publishedAt": "2026-12-09T09:00:20+00:00",
+      "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
+      "reason": "主役・紹介対象をタイトルから確定できないため未登録"
+    },
+    {
+      "id": "Kqy9C9sLZYU",
+      "title": "アークナイツ「密林の腫瘍」アニメPV",
+      "publishedAt": "2026-12-14T08:55:10+00:00",
       "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
       "reason": "主役・紹介対象をタイトルから確定できないため未登録"
     }
