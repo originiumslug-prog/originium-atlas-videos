@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-14T23:20:34+00:00",
+  "lastCheckedAt": "2026-12-15T17:01:48+00:00",
   "videos": [
+    {
+      "id": "tfy0PUz89hI",
+      "title": "アークナイツ × マイリトルポニー コラボPV",
+      "publishedAt": "2026-12-15T09:00:15+00:00"
+    },
     {
       "id": "Kqy9C9sLZYU",
       "title": "アークナイツ「密林の腫瘍」アニメPV",
@@ -73,11 +78,6 @@
       "id": "dWPGEIUr954",
       "title": "「ロドス学園」アナウンスPV",
       "publishedAt": "2026-10-24T13:20:17+00:00"
-    },
-    {
-      "id": "TrI5jgIhO4Q",
-      "title": "一分（ちょい）でわかるテラ 第8話 テラに源石がなくなったとしたら？",
-      "publishedAt": "2026-10-24T08:00:06+00:00"
     }
   ]
 }
