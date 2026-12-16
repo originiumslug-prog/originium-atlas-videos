@@ -1,6 +1,6 @@
 {
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
-  "lastCheckedAt": "2026-12-16T01:23:10Z",
+  "lastCheckedAt": "2026-12-16T13:34:43Z",
   "videos": [
     {
       "id": "TrI5jgIhO4Q",
@@ -216,6 +216,13 @@
       "id": "tfy0PUz89hI",
       "title": "アークナイツ × マイリトルポニー コラボPV",
       "publishedAt": "2026-12-15T09:00:15+00:00",
+      "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
+      "reason": "主役・紹介対象をタイトルから確定できないため未登録"
+    },
+    {
+      "id": "sXLHq0d1jyk",
+      "title": "アークナイツ「密林の腫瘍」イベントPV",
+      "publishedAt": "2026-12-16T09:00:15+00:00",
       "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
       "reason": "主役・紹介対象をタイトルから確定できないため未登録"
     }
