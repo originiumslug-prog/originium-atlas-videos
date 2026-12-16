@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-16T08:09:08+00:00",
+  "lastCheckedAt": "2026-12-16T19:06:35+00:00",
   "videos": [
+    {
+      "id": "sXLHq0d1jyk",
+      "title": "アークナイツ「密林の腫瘍」イベントPV",
+      "publishedAt": "2026-12-16T09:00:15+00:00"
+    },
     {
       "id": "tfy0PUz89hI",
       "title": "アークナイツ × マイリトルポニー コラボPV",
@@ -73,11 +78,6 @@
       "id": "ypBUPKXx_oI",
       "title": "「ロドス学園」朝8時",
       "publishedAt": "2026-10-25T09:30:21+00:00"
-    },
-    {
-      "id": "dWPGEIUr954",
-      "title": "「ロドス学園」アナウンスPV",
-      "publishedAt": "2026-10-24T13:20:17+00:00"
     }
   ]
 }
