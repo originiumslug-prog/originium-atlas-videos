@@ -1,6 +1,6 @@
 {
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
-  "lastCheckedAt": "2026-12-15T05:20:43Z",
+  "lastCheckedAt": "2026-12-16T01:23:10Z",
   "videos": [
     {
       "id": "TrI5jgIhO4Q",
@@ -209,6 +209,13 @@
       "id": "Kqy9C9sLZYU",
       "title": "アークナイツ「密林の腫瘍」アニメPV",
       "publishedAt": "2026-12-14T08:55:10+00:00",
+      "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
+      "reason": "主役・紹介対象をタイトルから確定できないため未登録"
+    },
+    {
+      "id": "tfy0PUz89hI",
+      "title": "アークナイツ × マイリトルポニー コラボPV",
+      "publishedAt": "2026-12-15T09:00:15+00:00",
       "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
       "reason": "主役・紹介対象をタイトルから確定できないため未登録"
     }
