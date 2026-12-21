@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-21T06:14:48+00:00",
+  "lastCheckedAt": "2026-12-21T16:08:19+00:00",
   "videos": [
+    {
+      "id": "4YCj_PByZbw",
+      "title": "アークナイツ「堕落者の黒流樹海」イベントPV",
+      "publishedAt": "2026-12-21T09:00:36+00:00"
+    },
     {
       "id": "H_sM4_XtK34",
       "title": "「Complicated Remedy」Monster Siren Records",
@@ -73,11 +78,6 @@
       "id": "SDpBZ3ZWCKI",
       "title": "アークナイツ「新たな礎」イベントPV",
       "publishedAt": "2026-10-26T08:00:21+00:00"
-    },
-    {
-      "id": "-88onn4e4yo",
-      "title": "「Immutable (Cover)」ケルシー",
-      "publishedAt": "2026-10-25T11:00:30+00:00"
     }
   ]
 }
