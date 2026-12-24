@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-24T00:45:55+00:00",
+  "lastCheckedAt": "2026-12-24T15:54:40+00:00",
   "videos": [
+    {
+      "id": "VLnrKg224Ak",
+      "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
+      "publishedAt": "2026-12-24T10:32:29+00:00"
+    },
     {
       "id": "j_mNytiyxjk",
       "title": "アークナイツ「玲瓏たる願い」スペシャル記念PV",
@@ -73,11 +78,6 @@
       "id": "7A9XWVbdQHE",
       "title": "アークナイツ 復刻「命ある者の旅」アニメPV",
       "publishedAt": "2026-11-03T08:55:14+00:00"
-    },
-    {
-      "id": "Vz-vVPuX8Gc",
-      "title": "「Don't Miss It」Clay Agnew/Timur Bekbosunov",
-      "publishedAt": "2026-10-30T06:01:30+00:00"
     }
   ]
 }
