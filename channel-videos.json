@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-25T01:44:58+00:00",
+  "lastCheckedAt": "2026-12-25T09:28:03+00:00",
   "videos": [
+    {
+      "id": "8ou44o3Kt_U",
+      "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
+      "publishedAt": "2026-12-25T08:58:55+00:00"
+    },
     {
       "id": "VLnrKg224Ak",
       "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
@@ -73,11 +78,6 @@
       "id": "op1CdvFEoQE",
       "title": "アークナイツ × モンスターハンター コラボ予告PV",
       "publishedAt": "2026-11-10T08:00:30+00:00"
-    },
-    {
-      "id": "7A9XWVbdQHE",
-      "title": "アークナイツ 復刻「命ある者の旅」アニメPV",
-      "publishedAt": "2026-11-03T08:55:14+00:00"
     }
   ]
 }
