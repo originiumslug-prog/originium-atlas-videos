@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
   "channelUrl": "https://www.youtube.com/@ArknightsStaff_JP",
-  "lastCheckedAt": "2026-12-27T23:13:49+00:00",
+  "lastCheckedAt": "2026-12-28T12:22:31+00:00",
   "videos": [
+    {
+      "id": "STA0GRKqGF8",
+      "title": "アークナイツ特別PV「黒流樹海：生還者の記録」",
+      "publishedAt": "2026-12-28T07:00:31+00:00"
+    },
     {
       "id": "8ou44o3Kt_U",
       "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
@@ -13,6 +18,11 @@
       "id": "VLnrKg224Ak",
       "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
       "publishedAt": "2026-12-24T10:32:29+00:00"
+    },
+    {
+      "id": "5d_mnddQrAM",
+      "title": "アークナイツ 7th Anniversary Special Streaming「Prism」",
+      "publishedAt": "2026-12-24T03:53:46+00:00"
     },
     {
       "id": "j_mNytiyxjk",
@@ -68,16 +78,6 @@
       "id": "QtBSumtUYbw",
       "title": "アークナイツ「泡影を穿つ碧雷」イベントPV",
       "publishedAt": "2026-11-14T09:00:35+00:00"
-    },
-    {
-      "id": "mJ0u-iqsT0s",
-      "title": "アークナイツ × モンスターハンター コラボアナウンスPV",
-      "publishedAt": "2026-11-11T03:00:05+00:00"
-    },
-    {
-      "id": "op1CdvFEoQE",
-      "title": "アークナイツ × モンスターハンター コラボ予告PV",
-      "publishedAt": "2026-11-10T08:00:30+00:00"
     }
   ]
 }
