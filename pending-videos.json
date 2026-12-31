@@ -1,6 +1,6 @@
 {
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
-  "lastCheckedAt": "2026-12-30T23:46:15Z",
+  "lastCheckedAt": "2026-12-31T15:27:23Z",
   "videos": [
     {
       "id": "TrI5jgIhO4Q",
@@ -272,6 +272,13 @@
       "id": "5d_mnddQrAM",
       "title": "アークナイツ 7th Anniversary Special Streaming「Prism」",
       "publishedAt": "2026-12-24T03:53:46+00:00",
+      "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
+      "reason": "主役・紹介対象をタイトルから確定できないため未登録"
+    },
+    {
+      "id": "shUwRBG85RM",
+      "title": "「Play Time」Megan Colton",
+      "publishedAt": "2026-12-31T08:00:06+00:00",
       "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
       "reason": "主役・紹介対象をタイトルから確定できないため未登録"
     }
