@@ -1,6 +1,6 @@
 {
   "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
-  "lastCheckedAt": "2027-01-01T02:52:02Z",
+  "lastCheckedAt": "2027-01-01T11:25:59Z",
   "videos": [
     {
       "id": "TrI5jgIhO4Q",
@@ -279,6 +279,13 @@
       "id": "shUwRBG85RM",
       "title": "「Play Time」Megan Colton",
       "publishedAt": "2026-12-31T08:00:06+00:00",
+      "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
+      "reason": "主役・紹介対象をタイトルから確定できないため未登録"
+    },
+    {
+      "id": "0IrOxYT4SOU",
+      "title": "「What an Electromagnetic Night」Mackenzie Sol",
+      "publishedAt": "2027-01-01T07:58:23+00:00",
       "channelId": "UCvoQlzEzqa6vQA8hq9GNNug",
       "reason": "主役・紹介対象をタイトルから確定できないため未登録"
     }
